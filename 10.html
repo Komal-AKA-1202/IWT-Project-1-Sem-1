@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Student Portal</title>
+</head>
+<body bgcolor="lightblue">
+
+  <header>
+    <img src="logo.png" alt="College logo" width="60">
+    <h1><font color="darkblue">Student Portal</font></h1>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a> |
+    <a href="#courses">Courses</a> |
+    <a href="#contact">Contact</a>
+  </nav>
+  <hr>
+
+  <main>
+
+    <section id="home">
+      <h2>Welcome, Student!</h2>
+      <p>See your courses and send a message to the college.</p>
+    </section>
+    <hr>
+
+    <section id="courses">
+      <h2>My Courses</h2>
+      <table border="1" cellpadding="8" bgcolor="white">
+        <caption>Courses this semester</caption>
+        <tr>
+          <th>Code</th>
+          <th>Course</th>
+        </tr>
+        <tr>
+          <td>CSE101</td>
+          <td>Programming in C</td>
+        </tr>
+        <tr>
+          <td>CSE102</td>
+          <td>Web Technology</td>
+        </tr>
+      </table>
+    </section>
+    <hr>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <p>Fields marked * are required.</p>
+      <form>
+        <label for="name">Name *</label><br>
+        <input type="text" id="name" required><br><br>
+
+        <label for="email">Email *</label><br>
+        <input type="email" id="email" required><br><br>
+
+        <label for="topic">Topic *</label><br>
+        <select id="topic" required>
+          <option value="">Choose one</option>
+          <option>Courses</option>
+          <option>Fees</option>
+          <option>Exams</option>
+        </select><br><br>
+
+        Year *<br>
+        <input type="radio" id="y1" name="year" value="1" required>
+        <label for="y1">1st</label>
+        <input type="radio" id="y2" name="year" value="2">
+        <label for="y2">2nd</label><br><br>
+
+        <label for="msg">Message *</label><br>
+        <textarea id="msg" rows="3" cols="30" required></textarea><br><br>
+
+        <input type="checkbox" id="agree" required>
+        <label for="agree">I confirm my details are correct *</label><br><br>
+
+        <button type="submit">Send</button>
+        <button type="reset">Clear</button>
+      </form>
+      <p><b>Note:</b> The browser will tell you if a box is empty.</p>
+    </section>
+
+  </main>
+  <hr>
+
+  <footer>
+    <p>Help desk: helpdesk@college.example</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>My Study Corner</title>
+	<style>
+		* { box-sizing: border-box; }
+		body {
+			margin: 0;
+			font-family: Arial, sans-serif;
+			color: #293846;
+			background: #f1f5f8;
+		}
+		header {
+			padding: 28px 16px;
+			text-align: center;
+			color: white;
+			background: #8304a3;
+		}
+		header h1 { margin: 0; }
+		header h1::after {
+			content: " ✦";
+			color: #ffd166;
+		}
+		nav {
+			padding: 14px;
+			text-align: center;
+			background: #f0540b;
+		}
+		nav a {
+			margin: 0 12px;
+			color: white;
+			text-decoration: none;
+		}
+		nav a:hover {
+			color: #ffd166;
+			text-decoration: underline;
+		}
+		main {
+			width: min(700px, 90%);
+			margin: 30px auto;
+		}
+		.card {
+			margin-bottom: 20px;
+			padding: 20px;
+			border-radius: 8px;
+			background: white;
+			box-shadow: 0 3px 10px #00000012;
+		}
+		.card h2::before {
+			content: "▸ ";
+			color: #e08b36;
+		}
+		.subjects li { padding: 7px; }
+		.subjects li:nth-child(odd) { background: #edf3f8; }
+		button {
+			padding: 10px 15px;
+			border: 0;
+			border-radius: 5px;
+			color: white;
+			background: #074309;
+			cursor: pointer;
+		}
+		button:hover { background: #7a1f1f; }
+		button:active { transform: scale(0.97); }
+		footer {
+			padding: 14px;
+			text-align: center;
+			color: #62dbe9;
+		}
+		footer p::after {
+			content: " — made for my IWT practice";
+			font-style: italic;
+		}
+	</style>
+</head>
+<body>
+	<header>
+		<h1>My Study Corner</h1>
+		<p>A small space to keep track of university life</p>
+	</header>
+	<nav>
+		<a href="#about">About</a>
+		<a href="#subjects">Subjects</a>
+	</nav>
+	<main>
+		<section class="card" id="about">
+			<h2>Welcome</h2>
+			<p>This simple page is a place to share what I am learning this semester.</p>
+			<button type="button">Keep studying</button>
+		</section>
+		<section class="card" id="subjects">
+			<h2>My subjects</h2>
+			<ul class="subjects">
+				<li>Linear Algebra and Calculus</li>
+				<li>Structure Programming in C</li>
+				<li>Introduction to Web technology</li>
+				<li>Fundamental of Computer Science</li>
+			</ul>
+		</section>
+	</main>
+</body>
+</html>

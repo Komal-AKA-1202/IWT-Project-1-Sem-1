@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Garden</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f8f0;
+            color: #23452b;
+        }
+
+        header,
+        main,
+        footer {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        nav a {
+            margin-left: 15px;
+            color: #23452b;
+            text-decoration: none;
+        }
+
+        .hero {
+            padding: 50px 0;
+            text-align: center;
+        }
+
+        h1 {
+            color: #397348;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 10px 16px;
+            background: #397348;
+            color: white;
+            text-decoration: none;
+        }
+
+        .cards {
+            display: flex;
+            gap: 15px;
+        }
+
+        .card {
+            flex: 1;
+            padding: 20px;
+            background: white;
+            border: 1px solid #c9ddc5;
+        }
+
+        footer {
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+
+            header,
+            .cards {
+                display: block;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 10px 10px 0 0;
+            }
+
+            .card {
+                margin-bottom: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <strong>MY GARDEN</strong>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#ideas">Ideas</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <h1>Make room for a little green.</h1>
+            <p>Simple ideas for bringing plants into your home.</p>
+            <a class="button" href="#ideas">Explore Ideas</a>
+        </section>
+
+        <section id="ideas">
+            <h2>Easy Garden Ideas</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Choose a plant</h3>
+                    <p>Pick a plant that suits your home and routine.</p>
+                </div>
+                <div class="card">
+                    <h3>Find sunlight</h3>
+                    <p>Place your plant near a bright window.</p>
+                </div>
+                <div class="card">
+                    <h3>Water regularly</h3>
+                    <p>Water the plant when the soil feels dry.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>About</h2>
+            <p>A garden can start with just one small plant.</p>
+        </section>
+    </main>
+
+    <footer>Made for plant lovers</footer>
+</body>
+
+</html>

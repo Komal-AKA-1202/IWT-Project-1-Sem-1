@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+</head>
+
+<body bgcolor="lightyellow">
+
+    <!-- heading of the page -->
+    <h1 align="center"><font color="darkblue">College Student Registration</font></h1>
+    <p align="center">Please fill this form to register</p>
+    <hr>
+
+    <!-- start of the form -->
+    <form action="#" method="post">
+
+        <!-- name -->
+        <h3><font color="green">Personal Information</font></h3>
+
+        First Name:
+        <input type="text" name="firstname" required>
+        <br><br>
+
+        Last Name:
+        <input type="text" name="lastname" required>
+        <br><br>
+
+        Email:
+        <input type="email" name="email" required>
+        <br><br>
+
+        Phone Number:
+        <input type="text" name="phone">
+        <br><br>
+
+        Date of Birth:
+        <input type="date" name="dob">
+        <br><br>
+
+        <!-- radio buttons for gender -->
+        Gender:
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female
+        <input type="radio" name="gender" value="other"> Other
+        <br><br>
+
+        <hr>
+
+        <!-- course part -->
+        <h3><font color="green">Course Information</font></h3>
+
+        Select Course:
+        <select name="course">
+            <option>Select</option>
+            <option>B.Tech</option>
+            <option>BCA</option>
+            <option>BBA</option>
+            <option>B.Com</option>
+        </select>
+        <br><br>
+
+        <!-- checkboxes for hobbies -->
+        Hobbies:
+        <input type="checkbox" name="hobby" value="reading"> Reading
+        <input type="checkbox" name="hobby" value="sports"> Sports
+        <input type="checkbox" name="hobby" value="music"> Music
+        <input type="checkbox" name="hobby" value="coding"> Coding
+        <br><br>
+
+        <!-- text area for address -->
+        Address:<br>
+        <textarea name="address" rows="4" cols="40"></textarea>
+        <br><br>
+
+        <hr>
+
+        <!-- login part -->
+        <h3><font color="green">Login Details</font></h3>
+
+        Username:
+        <input type="text" name="username" required>
+        <br><br>
+
+        Password:
+        <input type="password" name="password" required>
+        <br><br>
+
+        Confirm Password:
+        <input type="password" name="confirmpassword" required>
+        <br><br>
+
+        <!-- one more checkbox -->
+        <input type="checkbox" name="agree" required> I agree that all the information is correct
+        <br><br>
+
+        <!-- buttons -->
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+
+    </form>
+
+    
+    
+
+</body>
+</html>

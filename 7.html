@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+</head>
+
+<body bgcolor="lightyellow">
+
+    <h1 align="center"><font color="darkblue">Student Registration</font></h1>
+    <hr>
+
+    <form action="#" method="post">
+
+        <!-- name, only letters, 2 to 20 characters -->
+        Name:
+        <input type="text" name="name" required minlength="2" maxlength="20" pattern="[A-Za-z ]+" title="Only letters please">
+        <br><br>
+
+        <!-- email type checks for @ -->
+        Email:
+        <input type="email" name="email" required>
+        <br><br>
+
+        <!-- phone, exactly 10 digits -->
+        Phone:
+        <input type="text" name="phone" required pattern="[0-9]{10}" maxlength="10" title="Enter 10 digits">
+        <br><br>
+
+        <!-- age between 17 and 30 -->
+        Age:
+        <input type="number" name="age" required min="17" max="30">
+        <br><br>
+
+        Gender:
+        <input type="radio" name="gender" value="male" required> Male
+        <input type="radio" name="gender" value="female"> Female
+        <br><br>
+
+        Course:
+        <select name="course" required>
+            <option value="">Select</option>
+            <option>B.Tech</option>
+            <option>BCA</option>
+            <option>BBA</option>
+        </select>
+        <br><br>
+
+        <!-- address, at least 10 characters -->
+        Address:<br>
+        <textarea name="address" rows="3" cols="30" required minlength="10" maxlength="100"></textarea>
+        <br><br>
+
+        <!-- password, 6 to 12 characters -->
+        Password:
+        <input type="password" name="password" required minlength="6" maxlength="12">
+        <br><br>
+
+        <input type="checkbox" name="agree" required> I agree the details are correct
+        <br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+
+    </form>
+
+</body>
+</html>
