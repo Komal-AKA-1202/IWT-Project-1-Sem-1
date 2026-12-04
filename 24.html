@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solar System Explorer</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: #f3f6fa;
+      color: #26364a;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 18px 8%;
+      background-color: #17365d;
+      color: white;
+    }
+
+    header h2 {
+      display: inline;
+      margin-right: 35px;
+    }
+
+    nav {
+      display: inline;
+    }
+
+    nav a {
+      margin-right: 20px;
+      color: white;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      padding: 65px 20px;
+      background-color: #17365d;
+      background-image: url("ss1.jpg");
+      background-position: center 30%;
+      background-size: cover;
+      border-bottom: 5px solid #e8a832;
+      text-align: center;
+    }
+
+    .hero-label {
+      display: inline-block;
+      margin-bottom: 10px;
+      padding: 5px 12px;
+      border-radius: 15px;
+      background-color: #ffffff;
+      color: #17365d;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .hero h1 {
+      margin: 0;
+      color: white;
+      font-size: 40px;
+      text-shadow: 1px 1px 3px #000000;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: 15px auto;
+      color: white;
+      font-size: 18px;
+      text-shadow: 1px 1px 3px #000000;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 20px;
+      border-radius: 5px;
+      background-color: #e8a832;
+      color: #17283e;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .section {
+      max-width: 1000px;
+      margin: 25px auto;
+      padding: 35px;
+      background-color: white;
+    }
+
+    .section h2 {
+      display: inline-block;
+      margin-top: 0;
+      padding-bottom: 5px;
+      border-bottom: 3px solid #e8a832;
+      color: #17365d;
+    }
+
+    .planet-card {
+      display: inline-block;
+      width: 27%;
+      min-height: 150px;
+      margin: 1%;
+      padding: 18px;
+      border: 1px solid #d8e0e9;
+      border-radius: 7px;
+      background-color: #f7f9fc;
+      vertical-align: top;
+    }
+
+    .rocky-planets {
+      border-top: 5px solid #d97945;
+      background-color: #fff1e8;
+    }
+
+    .gas-giants {
+      border-top: 5px solid #8066b3;
+      background-color: #f1edfa;
+    }
+
+    .ice-giants {
+      border-top: 5px solid #39a89b;
+      background-color: #e8f7f5;
+    }
+
+    .planet-card h3 {
+      margin-top: 0;
+      color: #285d91;
+    }
+
+    .planet-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin-bottom: 12px;
+      border-radius: 5px;
+    }
+
+    .photo-credit {
+      margin-top: -10px;
+      color: #66717d;
+      font-size: 12px;
+    }
+
+    .gas-giants h3 {
+      color: #66518f;
+    }
+
+    .ice-giants h3 {
+      color: #237b73;
+    }
+
+    #facts {
+      border-left: 6px solid #e8a832;
+      background-color: #fffaf0;
+    }
+
+    .facts {
+      padding-left: 22px;
+    }
+
+    .facts li {
+      margin-bottom: 8px;
+    }
+
+    footer {
+      padding: 18px;
+      background-color: #17365d;
+      color: white;
+      text-align: center;
+    }
+
+    @media (max-width: 700px) {
+      header h2 {
+        display: block;
+        margin-bottom: 10px;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 5px 12px 5px 0;
+      }
+
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      .section {
+        margin: 15px;
+        padding: 25px;
+      }
+
+      .planet-card {
+        width: auto;
+        display: block;
+        margin: 12px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2>Solar System Explorer</h2>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#planets">Planet Groups</a>
+      <a href="#facts">Quick Facts</a>
+    </nav>
+  </header>
+
+  <div class="hero" id="home">
+    <span class="hero-label">A BEGINNER'S GUIDE TO SPACE</span>
+    <h1>Discover Our Solar System</h1>
+    <p>
+      Travel through space and learn about the planets, the Sun, and the
+      fascinating neighborhood we call home.
+    </p>
+    <a class="button" href="#planets">Explore the Planets</a>
+  </div>
+
+  <div class="section" id="planets">
+    <h2>Meet the Planet Groups</h2>
+    <p>Our eight planets are often described in three groups:</p>
+
+    <div class="planet-card rocky-planets">
+      <img src="https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia18/pia18033/PIA18033.jpg?w=1280&amp;h=1280&amp;fit=clip" alt="Earth seen from space">
+      <p class="photo-credit">Image: NASA</p>
+      <h3>Rocky Planets</h3>
+      <p>Mercury, Venus, Earth, and Mars have solid surfaces. Earth is the only planet known to support life.</p>
+    </div>
+
+    <div class="planet-card gas-giants">
+      <img src="https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia00/pia00343/jpeg/PIA00343.jpg?w=840&amp;h=840&amp;fit=clip" alt="Jupiter with bands of clouds">
+      <p class="photo-credit">Image: NASA</p>
+      <h3>Gas Giants</h3>
+      <p>Jupiter and Saturn are the largest planets. They are made mostly of gases and have many moons.</p>
+    </div>
+
+    <div class="planet-card ice-giants">
+      <img src="https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia01/pia01391/PIA01391.jpg?w=1000&amp;h=1000&amp;fit=clip" alt="Uranus seen by Voyager 2">
+      <p class="photo-credit">Image: NASA</p>
+      <h3>Ice Giants</h3>
+      <p>Uranus and Neptune are far from the Sun. They are cold worlds with thick atmospheres.</p>
+    </div>
+  </div>
+
+  <div class="section" id="facts">
+    <h2>Quick Space Facts</h2>
+    <ul class="facts">
+      <li>The Sun is a star at the center of our solar system.</li>
+      <li>Earth is the third planet from the Sun.</li>
+      <li>It takes Earth about one year to travel around the Sun.</li>
+      <li>The Moon is Earth's natural satellite.</li>
+    </ul>
+  </div>
+
+  <footer>
+    <p>Solar System Explorer | HTML and CSS Mini Project</p>
+  </footer>
+</body>
+</html>

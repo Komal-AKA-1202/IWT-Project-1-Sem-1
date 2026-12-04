@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    /* General page styles */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: white;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 6%;
+      background: #efedbc;
+      border-bottom: 1px solid #eeeeee;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      color: #1f2937;
+      font-weight: bold;
+    }
+
+    .brand img {
+      height: 45px;
+      width: auto;
+    }
+
+    .brand span {
+      font-size: 1.15rem;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+
+    nav a {
+      color: #374151;
+      font-size: 0.95rem;
+      font-weight: 500;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    nav a:hover {
+      color: #ba1822;
+    }
+
+    /* Main banner */
+    .hero {
+      min-height: 440px;
+      padding: 60px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: #ba1822;
+      color: white;
+    }
+
+    .hero h1 {
+      margin-bottom: 14px;
+      font-size: 2.5rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+
+    .hero p {
+      margin-bottom: 30px;
+      color: #f3f4f6;
+      font-size: 1.1rem;
+    }
+
+    .hero-btn {
+      padding: 13px 26px;
+      border-radius: 6px;
+      background: #fbbf24;
+      color: #111827;
+      font-weight: bold;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .hero-btn:hover {
+      background: #f59e0b;
+      transform: translateY(-2px);
+    }
+
+    /* Events and teaser sections */
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 60px 20px;
+    }
+
+    .section-title {
+      margin-bottom: 40px;
+      color: #1f2937;
+      font-size: 1.75rem;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .events-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .event-card {
+      overflow: hidden;
+      border-radius: 10px;
+      background: #f9fafb;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      transition: transform 0.25s ease;
+    }
+
+    .event-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .event-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .event-card-content {
+      padding: 20px;
+    }
+
+    .event-card-content h3 {
+      margin-bottom: 8px;
+      color: #1f2937;
+      font-size: 1.2rem;
+    }
+
+    .event-card-content p,
+    .teaser-box p {
+      color: #4b5563;
+    }
+
+    .event-card-content p {
+      font-size: 0.95rem;
+    }
+
+    #teaser {
+      margin-bottom: 60px;
+      border-radius: 12px;
+      background: #f8fafc;
+      text-align: center;
+    }
+
+    .teaser-box {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    .teaser-box p {
+      margin-bottom: 20px;
+    }
+
+    .video-placeholder iframe {
+      width: 100%;
+      height: 380px;
+      border: 0;
+      border-radius: 8px;
+      background: black;
+    }
+
+    /* Footer */
+    #footer {
+      padding: 35px 20px;
+      background: #111827;
+      color: #d1d5db;
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    #footer p {
+      margin: 5px 0;
+    }
+
+    /* Small screens */
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .hero h1 {
+        font-size: 1.9rem;
+      }
+    }
+  </style>
+  <title>Tech Fest Chitkara University 2026</title>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="brand">
+      <img src="https://www.chitkara.edu.in/wp-content/uploads/2020/03/chitkara-university-logo.png" alt="Chitkara University Logo" />
+      <span>Tech Fest Chitkara University 2026</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#teaser">Teaser</a></li>
+        <li><a href="#footer">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Chitkara University Tech &amp; Cultural Fest</h1>
+    <p>Two days of coding, robotics, music, and workshops.</p>
+    <a href="#events" class="hero-btn">Explore Events</a>
+  </section>
+
+  <!-- Featured Events Section -->
+  <section id="events" class="container">
+    <h2 class="section-title">Featured Events</h2>
+    <div class="events-grid">
+      <div class="event-card">
+        <img src="Hackathon.jpg" alt="Coding and Hackathon Event" />
+        <div class="event-card-content">
+          <h3>Coding &amp; Hackathon</h3>
+          <p>Build innovative solutions, collaborate with peers, and compete in exciting coding challenges.</p>
+        </div>
+      </div>
+      <div class="event-card">
+        <img src="Robowars.jpg" alt="Robotics Showcase Event" />
+        <div class="event-card-content">
+          <h3>Robotics Showcase</h3>
+          <p>Explore advanced robots, interactive demonstrations, and creative engineering projects.</p>
+        </div>
+      </div>
+      <div class="event-card">
+        <img src="concert.jpg" alt="Cultural Music Concert" />
+        <div class="event-card-content">
+          <h3>Cultural Music Night</h3>
+          <p>Enjoy live music and energetic performances celebrating talent, culture, and creativity.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Teaser Section -->
+  <section id="teaser" class="container">
+    <div class="teaser-box">
+      <h2 class="section-title">Official Fest Teaser</h2>
+      <p>Get ready for innovation, live performances, and inter-college competitions.</p>
+      <div class="video-placeholder">
+        <iframe
+          src="https://www.youtube.com/embed/C2enqUP2ZgE"
+          title="Official Fest Teaser"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <p><strong>Chitkara University, Punjab</strong></p>
+    <p>Contact: techfest@chitkara.edu.in | &copy; 2026 Tech Fest Chitkara University</p>
+  </footer>
+
+</body>
+</html>
