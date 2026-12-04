@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chitkara University</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+   
+    html {
+      scroll-behavior: smooth;  
+    }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #333;
+      background-color: #f7f8fa;
+    }
+
+    
+    .navbar {
+      background-color: #4b3387;
+      color: white;
+      padding: 16px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+    }
+    .navbar strong {
+      font-size: 22px;
+      letter-spacing: 0.5px;
+    }
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      margin-left: 22px;
+      padding: 6px 0;
+      border-bottom: 2px solid transparent;
+    }
+    .navbar a:hover {
+      border-bottom: 2px solid #f2c94c;
+    }
+
+    
+    .hero {
+      background-color: #e8eef7;
+      text-align: center;
+      padding: 90px 20px;
+      border-bottom: 4px solid #f2c94c;
+    }
+    .hero h1 {
+      color:#4b3387;
+      font-size: 42px;
+      margin: 0 0 10px 0;
+    }
+    .hero p {
+      font-size: 19px;
+      color: #555;
+      margin: 0 0 28px 0;
+    }
+    .button {
+      background-color:#4b3387;
+      color: white;
+      text-decoration: none;
+      padding: 12px 28px;
+      border-radius: 30px;
+    }
+    .button:hover {
+      background-color: #4b3387;
+    }
+
+  
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: 0 auto;
+      padding-bottom: 20px;
+    }
+    h2 {
+      color: #4b3387;
+      margin-top: 50px;
+      margin-bottom: 15px;
+      padding-left: 12px;
+      border-left: 5px solid #f2c94c;
+      scroll-margin-top: 80px;   
+    }
+
+    
+    .cards {
+      display: flex;
+      gap: 20px;
+    }
+    .card {
+      flex: 1;
+      background-color: white;
+      padding: 22px;
+      border: 1px solid #e2e5ea;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    }
+    .card:hover {
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+    }
+    .card h3 {
+      color: #4b3387;
+      margin-top: 0;
+      margin-bottom: 5px;
+    }
+    .card p {
+      margin: 0;
+      color: #666;
+    }
+
+   
+    .info-box {
+      background-color: white;
+      border: 1px solid #e2e5ea;
+      border-radius: 10px;
+      padding: 20px 25px;
+    }
+    .info-box ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    
+    .footer {
+      background-color: #4b3387;
+      color: white;
+      text-align: center;
+      padding: 22px;
+      margin-top: 50px;
+    }
+
+   
+    @media (max-width: 700px) {
+      .navbar {
+        flex-direction: column;
+        padding: 12px;
+        position: static;
+      }
+      .navbar a {
+        display: inline-block;
+        margin: 8px 8px 0 8px;
+      }
+      .hero {
+        padding: 60px 20px;
+      }
+      .hero h1 {
+        font-size: 30px;
+      }
+      .cards {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <div class="navbar">
+    <strong>Chitkara University</strong>
+    <div>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#courses">Courses</a>
+      <a href="#admissions">Admissions</a>
+      <a href="#contact">Contact</a>
+     
+      <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development" target="_blank">Resources</a>
+    </div>
+  </div>
+
+  
+  <div class="hero" id="home">
+    <h1>Welcome to Chitkara University</h1>
+    <p>Learn. Grow. Succeed.</p>
+    <a class="button" href="#courses">See Our Courses</a>
+  </div>
+
+  <div class="container">
+
+   
+    <h2 id="about">About Us</h2>
+    <p>Chitkara University has been teaching students since 2010. We believe in learning by doing, with friendly teachers and hands-on labs.</p>
+
+  
+    <h2 id="courses">Our Courses</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>B.Tech CSE</h3>
+        <p>4 years</p>
+      </div>
+      <div class="card">
+        <h3>BCA</h3>
+        <p>3 years</p>
+      </div>
+      <div class="card">
+        <h3>MBA</h3>
+        <p>2 years</p>
+      </div>
+    </div>
+
+    <!-- ===== ADMISSIONS ===== -->
+    <h2 id="admissions">Admissions</h2>
+    <div class="info-box">
+      <ul>
+        <li>Applications open every June.</li>
+        <li>Fill the form and upload your marksheets.</li>
+        <li>Merit list is shared by the end of July.</li>
+      </ul>
+    </div>
+
+    
+    <h2 id="contact">Contact</h2>
+    <div class="info-box">
+      <ul>
+        <li>Email: cuiet@chitkarau.edu</li>
+        <li>Phone: 0175-1234567</li>
+      </ul>
+    </div>
+
+  </div>
+
+
+  <div class="footer">&copy; 2026 Chitkara University</div>
+
+</body>
+</html>

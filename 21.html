@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Tech Fest Chitkara University</title>
+  <style>
+   
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #f4f4f9;
+    }
+
+   
+    img, video {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    
+    header {
+      background: #e3e7a6;
+      color: #871561;
+      padding: 15px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand img {
+      width: 110px;
+      height: auto;
+    }
+
+    nav a {
+      color: #871561;
+      text-decoration: none;
+      margin-left: 15px;
+    }
+
+   
+    .hero {
+      background: #bd1024;
+      color: #fff;
+      text-align: center;
+      padding: 60px 20px;
+      min-height: 45dvh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .btn {
+      background: #f59e0b;
+      color: #000;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      margin-top: 15px;
+      display: inline-block;
+    }
+
+    
+    .container {
+      max-width: 1500px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+    }
+
+    .card-text {
+      padding: 15px;
+    }
+
+    
+    video, .video-embed {
+      width: 100%;
+      max-width: 700px;
+      margin: 0 auto;
+      border-radius: 8px;
+    }
+
+    .video-embed {
+      aspect-ratio: 16 / 9;
+      height: auto;
+      border: 0;
+      display: block;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #6f87de;
+      color: #150101;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">
+      <img src="https://www.chitkara.edu.in/wp-content/uploads/2020/03/chitkara-university-logo.png" alt="Chitkara University logo">
+      <strong>Tech Fest Chitkara University 2026</strong>
+    </div>
+    <nav>
+      <a href="#events">Events</a>
+      <a href="#teaser">Teaser</a>
+      <a href="#footer">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Chitkara University Tech & Cultural Fest</h1>
+    <p>Two days of coding, robotics, music, and workshops.</p>
+    <a href="#events" class="btn">Explore Events</a>
+  </section>
+
+  <section id="events" class="container">
+    <h2>Featured Events</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="Hackathon.jpg" alt="Hackathon" width="400" height="250" loading="lazy">
+        <div class="card-text">
+          <h3>24-Hour Hackathon</h3>
+          <p>Build software solutions and win cash prizes.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="Robowars.jpg" alt="Robo Wars" width="400" height="250" loading="lazy">
+        <div class="card-text">
+          <h3>Robo Wars</h3>
+          <p>Watch custom-built bots battle in the main arena.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="concert.jpg" alt="Concert" width="400" height="250" loading="lazy">
+        <div class="card-text">
+          <h3>Star Night Concert</h3>
+          <p>Live bands, food stalls, and DJ performances.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="teaser" class="container">
+    <h2>Event Teaser</h2>
+    <iframe
+      class="video-embed"
+      src="https://www.youtube.com/embed/C2enqUP2ZgE"
+      title="Chitkara University event teaser"
+      loading="lazy"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen>
+    </iframe>
+  </section>
+
+  <footer id="footer">
+    <p>&copy; 2026 Chitkara University Event Committee</p>
+  </footer>
+
+</body>
+</html>
